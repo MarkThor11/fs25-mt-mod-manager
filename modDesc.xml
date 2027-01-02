@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<modDesc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" descVersion="117"
+    xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/modDesc.xsd">
+    <author>MarkThor11</author>
+    <version>1.4.8</version>
+    <title>
+        <en>FS25 MT Mod Manager</en>
+    </title>
+    <description>
+        <en>FS25 MT Mod Manager is a standalone desktop application for managing your Farming Simulator 25 mods, savegames, profiles, and performance settings — all in one clean, dark-mode interface.
+
+Key Features:
+- ModHub Browser and Downloads: Browse, search, and download mods directly inside the app.
+- Full Library Management: Organize installed, favourite, hidden, and third-party mods with standardized mod cards.
+- Maps Browser: Dedicated view for discovering and managing FS25 maps.
+- Profiles: Keep separate mod setups and configurations for different playthroughs.
+- Savegames and Save Transfer: Manage savegames, create reusable templates, configure cloud backup retention, and transfer saves.
+- Keybinds Manager: View and manage your FS25 keybindings.
+- One-Click Optimization, Benchmarking & Visual Tweaks: Run automated in-game benchmarks with saved snapshots, unlock the 4 GB VRAM streaming budget, disable distance blur, and tune advanced graphics settings.
+- Integrated Radio Stations: Manage and stream internet radio directly inside the app.
+- Diagnostic Reporting: Generate quick technical snapshots for troubleshooting and support.
+- Auto-Update System: Stay up to date with the latest releases automatically.
+
+How to Install (Important):
+This is a standalone desktop application, NOT an in-game FS25 mod — do not place this in your FS25 mods folder. Download and run the latest installer from the GitHub Releases page:
+https://github.com/MarkThor11/fs25-mt-mod-manager/releases
+
+Copyright (c) 2026 MarkThor11 (Mark). All rights reserved.
+Not affiliated with GIANTS Software.</en>
+    </description>
+    <iconFilename>assets/icon.png</iconFilename>
+    <multiplayer supported="false" />
+</modDesc>
